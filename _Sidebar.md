@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/Simonk007/wiki/wiki)
+* [Software jeg bruger[(https://github.com/Simonk007/vidensdeling/wiki/Software-jeg-bruger)
 
 **Home Assistant**
 
