@@ -13,4 +13,4 @@
 * [Plast typer](https://github.com/Simonk007/wiki/blob/master/3D_print/plat_typer.md)
 * [3d print Webshops](https://github.com/Simonk007/wiki/blob/master/3D_print/webshops.md)
 * [3D designs klar til print](https://github.com/Simonk007/wiki/blob/master/3D_print/3d_faerdige_designs.md)
-* [Octorprint](https://octoprint.org/)
+* [Software](https://octoprint.org/)
