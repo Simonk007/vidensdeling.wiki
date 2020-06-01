@@ -9,4 +9,5 @@
 * Brugt filament: 13.82m
 * Brugt filament (g): 41.23
 * Print tid: 5t 30m
+* STL filer: https://www.thingiverse.com/thing:3611322
 ![SD_kort_holder](https://user-images.githubusercontent.com/5716779/83385303-46473280-a3e9-11ea-915e-8fa3abfc4346.jpg)
