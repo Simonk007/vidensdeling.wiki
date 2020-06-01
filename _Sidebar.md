@@ -15,3 +15,4 @@
 * [3D print webshops](https://github.com/Simonk007/wiki/blob/master/3D_print/webshops.md)
 * [3D designs klar til print](https://github.com/Simonk007/wiki/blob/master/3D_print/3d_faerdige_designs.md)
 * [Software](https://github.com/Simonk007/wiki/blob/master/3D_print/software.md/)
+* [Mine prints](https://github.com/Simonk007/vidensdeling/wiki/Mine-prints)
