@@ -8,3 +8,4 @@
 * BalenaEtcher (flash image til SD kort) -> https://www.balena.io/etcher/
 * SD Formatter (formatere SD kort) -> https://www.sdcard.org/downloads/formatter/
 * PrusaSlicer (3D slicer til min Prusa printer) -> https://www.prusa3d.com/prusaslicer/
+* NETworkManager -> https://github.com/BornToBeRoot/NETworkManager
