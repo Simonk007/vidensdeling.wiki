@@ -4,7 +4,7 @@
 * [Software jeg bruger](https://github.com/Simonk007/vidensdeling/wiki/Software-jeg-bruger)
 
 **Home Assistant**
-
+* [Tasmota](https://github.com/Simonk007/vidensdeling/wiki/Tasmota)
 **Ubiquiti**
 
 **Mikrotik**
