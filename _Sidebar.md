@@ -19,4 +19,4 @@
 * [Software](https://github.com/Simonk007/wiki/blob/master/3D_print/software.md/)
 * [Mine prints](https://github.com/Simonk007/vidensdeling/wiki/Mine-prints)  
 
-** Diverse
+** Diverse**
