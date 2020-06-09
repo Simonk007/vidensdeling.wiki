@@ -3,9 +3,9 @@
 * [Home](https://github.com/Simonk007/wiki/wiki)
 * [Software jeg bruger](https://github.com/Simonk007/vidensdeling/wiki/Software-jeg-bruger)
 
-**Home Assistant**
-* [MQTT](https://github.com/Simonk007/vidensdeling/wiki/MQTT)  
+**Home Assistant** 
 * [HA installation Ubuntu](https://github.com/Simonk007/vidensdeling/wiki/Home-Assistant-installation-Ubuntu)  
+* [MQTT](https://github.com/Simonk007/vidensdeling/wiki/MQTT) 
 * [Tasmota](https://github.com/Simonk007/vidensdeling/wiki/Tasmota)
 * [Tasmota flash hvordan](https://github.com/Simonk007/vidensdeling/wiki/Tasmota-flash-hvordan)  
 
