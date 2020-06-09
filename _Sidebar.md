@@ -6,6 +6,7 @@
 **Home Assistant**
 * [Tasmota](https://github.com/Simonk007/vidensdeling/wiki/Tasmota)  
 * [MQTT](https://github.com/Simonk007/vidensdeling/wiki/MQTT)  
+* [HA installation Ubuntu](https://github.com/Simonk007/vidensdeling/wiki/Home-Assistant-installation-Ubuntu)  
 
 **Ubiquiti**
 
