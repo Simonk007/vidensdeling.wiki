@@ -8,7 +8,7 @@
 * [MQTT](https://github.com/Simonk007/vidensdeling/wiki/MQTT) 
 * [Tasmota](https://github.com/Simonk007/vidensdeling/wiki/Tasmota)
 * [Tasmota flash hvordan](https://github.com/Simonk007/vidensdeling/wiki/Tasmota-flash-hvordan)  
-* [Tuya 4gang switch](https://github.com/Simonk007/vidensdeling/wiki/tuya4gang)  
+* [Tuya 4gang switch](https://github.com/Simonk007/vidensdeling/wiki/tuya 4 gang switch)  
 
 **Ubiquiti**
 
