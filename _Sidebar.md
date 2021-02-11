@@ -9,6 +9,7 @@
 * [Tasmota](https://github.com/Simonk007/vidensdeling/wiki/Tasmota)
 * [Tasmota flash hvordan](https://github.com/Simonk007/vidensdeling/wiki/Tasmota-flash-hvordan)  
 * [Tuya 4gang switch](https://github.com/Simonk007/vidensdeling/wiki/tuya4gang)
+* [Tuya-convert](https://github.com/ct-Open-Source/tuya-convert)
 
 **Ubiquiti**
 
